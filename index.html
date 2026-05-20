@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Kopi District menyajikan kopi harian, single origin Indonesia, dan suasana district yang hangat untuk bekerja, bertemu, dan menikmati seduhan."
+    />
+    <title>Kopi District | Good Coffee, Good District</title>
+    <link rel="icon" href="assets/logo%20kopi%20district.png" type="image/png" />
+    <link rel="preload" href="styles.css" as="style" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Kopi District beranda">
+        <img src="assets/logo%20kopi%20district.png" alt="" />
+        <span>Kopi District</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" data-nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">Tentang</a>
+        <a href="#place">District</a>
+        <a href="#visit">Kunjungi</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1800&q=85"
+            alt=""
+          />
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <img class="hero-logo" src="assets/logo%20kopi%20district.png" alt="Logo Kopi District" />
+          <p class="eyebrow">Good Coffee, Good District</p>
+          <h1 id="hero-title">Kopi District</h1>
+          <p class="hero-copy">
+            Rumah kopi untuk warga kota yang mencari seduhan rapi, ruang yang hidup, dan rasa yang tetap dekat.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#menu">Lihat Menu</a>
+            <a class="button ghost" href="#visit">Jam Buka</a>
+          </div>
+        </div>
+        <div class="hero-status" aria-label="Status kedai">
+          <span>Buka</span>
+          <strong>08.00 - 22.00</strong>
+        </div>
+      </section>
+
+      <section class="intro section-pad">
+        <div class="section-kicker">Daily brew, district mood</div>
+        <div class="intro-grid">
+          <h2>Kopi yang dibuat serius, tapi tetap terasa santai.</h2>
+          <p>
+            Kami memilih biji kopi lokal, memanggang dalam batch kecil, lalu menyajikannya dalam ritme yang pas untuk
+            pagi yang cepat, siang yang fokus, dan malam yang panjang.
+          </p>
+        </div>
+      </section>
+
+      <section class="catalog section-pad" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading">
+          <span class="section-kicker">Menu produk</span>
+          <h2 id="menu-title">Pilih kopi favoritmu.</h2>
+        </div>
+        <div class="catalog-grid">
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="assets/Americano%20District.png"
+                alt="Americano District"
+                onerror="this.src='assets/logo%20kopi%20district.png'"
+              />
+            </div>
+            <div class="product-info">
+              <span class="menu-tag">Iced</span>
+              <h3>Americano District</h3>
+              <p>Espresso house blend yang clean, ringan, dan tegas.</p>
+              <div class="product-bottom">
+                <strong>Rp 22K</strong>
+                <a
+                  class="order-link"
+                  href="https://wa.me/6281330949567?text=Halo%20Kopi%20District%2C%20saya%20mau%20pesan%20Americano%20District"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Order
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="assets/District%20Latte.png"
+                alt="District Latte"
+                onerror="this.src='assets/logo%20kopi%20district.png'"
+              />
+            </div>
+            <div class="product-info">
+              <span class="menu-tag">Hot</span>
+              <h3>District Latte</h3>
+              <p>Espresso dan susu creamy dengan aftertaste karamel.</p>
+              <div class="product-bottom">
+                <strong>Rp 28K</strong>
+                <a
+                  class="order-link"
+                  href="https://wa.me/6281330949567?text=Halo%20Kopi%20District%2C%20saya%20mau%20pesan%20District%20Latte"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Order
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="assets/Kopi%20Susu.png"
+                alt="Kopi Susu"
+                onerror="this.src='assets/logo%20kopi%20district.png'"
+              />
+            </div>
+            <div class="product-info">
+              <span class="menu-tag">Iced</span>
+              <h3>Kopi Susu</h3>
+              <p>Kopi susu gula aren dengan body tebal dan manis pas.</p>
+              <div class="product-bottom">
+                <strong>Rp 24K</strong>
+                <a
+                  class="order-link"
+                  href="https://wa.me/6281330949567?text=Halo%20Kopi%20District%2C%20saya%20mau%20pesan%20Kopi%20Susu"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Order
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image">
+              <img
+                src="assets/Cocoa%20District.png"
+                alt="Cocoa District"
+                onerror="this.src='assets/logo%20kopi%20district.png'"
+              />
+            </div>
+            <div class="product-info">
+              <span class="menu-tag">Non Coffee</span>
+              <h3>Cocoa District</h3>
+              <p>Cokelat pekat, susu lembut, dan sentuhan sea salt.</p>
+              <div class="product-bottom">
+                <strong>Rp 27K</strong>
+                <a
+                  class="order-link"
+                  href="https://wa.me/6281330949567?text=Halo%20Kopi%20District%2C%20saya%20mau%20pesan%20Cocoa%20District"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Order
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about-image">
+          <img
+            src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1200&q=85"
+            alt="Barista menyiapkan kopi di kedai"
+          />
+        </div>
+        <div class="about-content">
+          <span class="section-kicker">Tentang Kopi District</span>
+          <h2 id="about-title">Kedai rumahan dengan rasa yang dibuat serius.</h2>
+          <p>
+            Kopi District hadir dari rumah untuk menghadirkan kopi yang dekat, hangat, dan mudah dinikmati setiap hari.
+            Kami percaya kopi yang baik tidak harus terasa jauh: cukup seduhan yang rapi, bahan yang dipilih dengan
+            teliti, dan ruang kecil yang terasa akrab.
+          </p>
+          <dl class="about-notes">
+            <div>
+              <dt>Konsep</dt>
+              <dd>Home coffee, fresh brew, neighborhood mood</dd>
+            </div>
+            <div>
+              <dt>Rasa</dt>
+              <dd>Balance, creamy, dan nyaman untuk harian</dd>
+            </div>
+            <div>
+              <dt>Lokasi</dt>
+              <dd>Sawojajar, Malang</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="place section-pad" id="place" aria-labelledby="place-title">
+        <div class="place-layout">
+          <div class="place-photo">
+            <img src="assets/district-place.jpg" alt="Area outdoor Kopi District dengan meja dan kursi" />
+          </div>
+          <div class="place-content">
+            <span class="section-kicker">The district</span>
+            <h2 id="place-title">Tempat singgah yang tetap punya energi kota.</h2>
+            <div class="place-grid">
+              <article>
+                <h3>Outdoor corner</h3>
+                <p>Area terbuka yang nyaman untuk ngopi santai, ngobrol, atau menikmati sore hari.</p>
+              </article>
+              <article>
+                <h3>Slow bar</h3>
+                <p>Area seduh untuk ngobrol soal biji kopi, metode, dan rasa yang sedang kamu cari.</p>
+              </article>
+              <article>
+                <h3>Community mood</h3>
+                <p>Ruang kecil yang terasa akrab untuk bertemu teman, kerja ringan, dan jeda dari ritme kota.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="visit" id="visit" aria-labelledby="visit-title">
+        <div class="visit-panel">
+          <span class="section-kicker">Visit us</span>
+          <h2 id="visit-title">Datang ke district kamu berikutnya.</h2>
+          <p>Jl. Danau Bratan Timur II, Sawojajar, Malang</p>
+          <div class="visit-details">
+            <span>Senin - Jumat: 08.00 - 22.00</span>
+            <span>Sabtu - Minggu: 07.00 - 23.00</span>
+          </div>
+          <div class="visit-actions">
+            <a class="button primary" href="https://maps.app.goo.gl/HXXprghXQmiMhcLB6" target="_blank" rel="noreferrer">
+              Buka Maps
+            </a>
+            <a class="button ghost" href="https://wa.me/6281330949567" target="_blank" rel="noreferrer">
+              Chat WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img src="assets/logo%20kopi%20district.png" alt="" />
+      <p>Kopi District</p>
+      <span>Good Coffee, Good District</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
